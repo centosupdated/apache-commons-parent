@@ -3,7 +3,7 @@
 
 Name:             apache-%{short_name}
 Version:          26
-Release:          7%{?dist}
+Release:          8%{?dist}
 Summary:          Apache Commons Parent Pom
 Group:            Development/Libraries
 License:          ASL 2.0
@@ -49,6 +49,9 @@ The Project Object Model files for the apache-commons packages.
 %doc LICENSE.txt NOTICE.txt
 
 %changelog
+* Fri Dec 27 2013 Daniel Mach <dmach@redhat.com> - 26-8
+- Mass rebuild 2013-12-27
+
 * Thu Sep 19 2013 Mikolaj Izdebski <mizdebsk@redhat.com> - 26-7
 - Add missing Requires: buildnumber-maven-plugin
 
